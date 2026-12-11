@@ -78,7 +78,7 @@ Download the `FullAssembly.3mf` from the repo or the Releases tab and print the 
 
 ## Home Assistant Dashboard
 
-If you are connecting this to Home Assistant and want the UI dashboard card shown in the video, you will need to install HACS (Home Assistant Community Store) and download the **[Zone Mapper Lovelace Card](https://github.com/ApolloAutomation/zone-mapper-card)**.
+If you are connecting this to Home Assistant and want the UI dashboard card shown in the video, you will need to install HACS (Home Assistant Community Store) (if your Home Assistant version is 2026.10 or older) and download the **[Zone Mapper Lovelace Card](https://github.com/ApolloAutomation/zone-mapper-card)**. In versions 2026.11 and newer, HACS has been fully integrated into Home Assistant by defualt, now called "Marketplace". It can be found at Settings -> Marketplace. From there, go "Add from link", then paste in the GitHub URL. Then it can be searched and installed as usual in the "Browse" tab.
 
 ## Support the project
 [Patreon](https://www.patreon.com/FEATURE418) for anyone interested, so I can continue making projects like this. Thanks!
